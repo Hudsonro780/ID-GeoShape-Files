@@ -33,15 +33,17 @@ library(ggplot2)
 
 # ---- Function ----
 
-flag_geo_shape_road <- function(road,
-                              state,
-                              full_state,
-                              axis,
-                              flag_side,
-                              year,
-                              xlsx_filename,
-                              main_name,
-                              set_wd = TRUE) {
+flag_geo_shape_road <- function(
+    road,
+    state,
+    full_state,
+    axis,
+    flag_side,
+    year,
+    xlsx_filename,
+    main_name,
+    set_wd = TRUE
+    ) {
   
   # ---- set working directory ----
   # self contained to user machine
